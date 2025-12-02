@@ -1,6 +1,6 @@
 | Funktioner      | Virker      | Virker ikke      | 
 | ------------- | ------------- | ------------- |
-| Funktionen/værktøjet kommer kommer frem i menuen i QGIS  | :heavy_check_mark: |  |
+| Funktionen/værktøjet kommer kommer frem i menuen i QGIS  |  |  |
 | Dataen vises i kortet  |  |  |
 | Værktøjet kan afinstalleres, og fjernes derfor fra menuen  |  |  |
 | Den kan søge på adresser, matrikler, kommuner osv., og det rigtige kommer frem  |  |  |
